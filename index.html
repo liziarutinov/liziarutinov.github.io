@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Julhälsning till Webbklassen</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1><i class="fas fa-tree"></i> God Jul, Webbutvecklare! <i class="fas fa-tree"></i></h1>
+            <p class="subtitle">En interaktiv julhälsning från din lärare fixad av Lizi och Anton</p>
+        </header>
+        
+        <main>
+            <div class="snow-scene">
+                <div class="ground"></div>
+                <div class="tree" id="tree1">
+                    <div class="trunk"></div>
+                    <div class="branches"></div>
+                    <div class="decorations"></div>
+                </div>
+                <div class="tree" id="tree2">
+                    <div class="trunk"></div>
+                    <div class="branches"></div>
+                    <div class="decorations"></div>
+                </div>
+                <div class="snowman">
+                    <div class="snowball large"></div>
+                    <div class="snowball medium"></div>
+                    <div class="snowball small">
+                        <div class="hat"></div>
+                        <div class="eye left"></div>
+                        <div class="eye right"></div>
+                        <div class="nose"></div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="message-box">
+                <h2>En speciell hälsning till er</h2>
+                <p id="greeting-text">Kära webbutvecklingsklass, jag önskar er alla en riktigt god jul och en fantastisk start på det nya året! Ni har gjort så bra ifrån er och jag ser fram emot att fortsätta vår resa i webbens underbara värld tillsammans med er.</p>
+                <button id="change-greeting">Ändra hälsning</button>
+                <button id="add-decoration">Lägg till dekoration</button>
+            </div>
+            
+            <div class="counter-section">
+                <h3>Julklappsräknare</h3>
+                <div class="counter">
+                    <button id="decrease">-</button>
+                    <span id="gift-count">0</span>
+                    <button id="increase">+</button>
+                </div>
+                <p id="gift-message">Inga julklappar än... 😟</p>
+            </div>
+            
+            <div class="instructions">
+                <h2><i class="fas fa-lightbulb"></i> Instruktioner till eleverna</h2>
+                <div class="instruction-card">
+                    <h3>1. HTML-strukturen</h3>
+                    <p>Skapa ett grundläggande HTML-dokument med head och body. Inuti body, lägg till div-containrar för olika delar av din julhälsning.</p>
+                </div>
+                <div class="instruction-card">
+                    <h3>2. CSS-styling</h3>
+                    <p>Använd CSS för att styla elementen. Prova att ändra färger, storlekar och positioner. Använd flexbox eller grid för layouten.</p>
+                </div>
+                <div class="instruction-card">
+                    <h3>3. JavaScript-interaktion</h3>
+                    <p>Lägg till knappar och skriv JavaScript som svarar på klick-händelser. Prova att ändra text, lägga till element eller ändra CSS via JavaScript.</p>
+                </div>
+                <div class="instruction-card">
+                    <h3>4. Ditt eget påfund</h3>
+                    <p>Lägg till något eget - fler julmotiv, animationer, ljud eller något annat som får din julhälsning att sticka ut!</p>
+                </div>
+            </div>
+        </main>
+        
+        <footer>
+            <p>Skapad med ❤️ för webbutvecklingsklassen | <span id="current-year">2023</span></p>
+        </footer>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
